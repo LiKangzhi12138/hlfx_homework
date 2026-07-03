@@ -1,0 +1,52 @@
+# IDE and local assistant settings
+.idea/
+.vscode/
+.agents/
+.codex/
+*.iml
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build and package artifacts
+build/
+dist/
+*.egg-info/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Spark local runtime files
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Course-provided datasets (including the 595 MB patches.csv)
+/hw1-bundle/**/data/*
+/hw2-bundle/**/data/*
+!/hw1-bundle/**/data/Readme.txt
+!/hw2-bundle/**/data/Readme.txt
+
+# Reproducible full outputs; keep report_results as report-ready artifacts
+/mmds_homework_code/**/output/

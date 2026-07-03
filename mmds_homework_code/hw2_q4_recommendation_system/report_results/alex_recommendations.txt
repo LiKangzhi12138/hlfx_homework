@@ -1,0 +1,13 @@
+user-user 给 Alex 的 top 5 推荐
+1. FOX 28 News at 10pm (index=96, score=908.48005348)
+2. Family Guy (index=74, score=861.17599929)
+3. 2009 NCAA Basketball Tournament (index=45, score=827.60129547)
+4. NBC 4 at Eleven (index=60, score=784.78195890)
+5. Two and a Half Men (index=9, score=757.60111810)
+
+item-item 给 Alex 的 top 5 推荐
+1. FOX 28 News at 10pm (index=96, score=31.36470168)
+2. Family Guy (index=74, score=30.00114180)
+3. NBC 4 at Eleven (index=60, score=29.39679777)
+4. 2009 NCAA Basketball Tournament (index=45, score=29.22700156)
+5. Access Hollywood (index=82, score=28.97127767)
